@@ -1,0 +1,7 @@
+padroescomportamentais\memento\PedidoEstadoCancelado.class
+padroescomportamentais\memento\Pedido.class
+padroescomportamentais\memento\PedidoEstadoPendente.class
+padroescomportamentais\memento\PedidoEstadoConfirmado.class
+padroescomportamentais\memento\PedidoEstadoEnviado.class
+padroescomportamentais\memento\PedidoEstado.class
+padroescomportamentais\memento\PedidoEstadoEntregue.class
